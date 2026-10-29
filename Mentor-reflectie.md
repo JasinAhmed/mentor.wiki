@@ -2,7 +2,9 @@
 
 Ik heb gekeken naar hoe ik de eerstejaars heb geholpen en wat zij daarvan vonden. Op 30 september gaf ik feedback op CSS-layout en op 21 oktober hielp ik bij de WCAG-audit. Ik heb ook vragen beantwoord over HTML, CSS, de HTML-validator en skiplinks.
 
-Uit de feedback blijkt dat studenten mijn uitleg duidelijk vonden en dat ik een goede sfeer bracht. Daar ben ik blij mee. Er zijn ook dingen die ik wil verbeteren, zoals rustiger praten en niet meteen naar een oplossing gaan.
+Tijdens de WCAG-audit heb ik uitleg gegeven en studenten geholpen met de opdracht. De docenten gaven hier ook uitleg over. Ik deed dit dus samen met hen.
+
+Uit de feedback blijkt dat studenten mijn uitleg duidelijk vonden en dat ik een goede sfeer bracht. Daar ben ik blij mee. Er zijn ook dingen die ik wil verbeteren, zoals rustiger praten en beter doorvragen voordat ik een oplossing geef.
 
 ## 1. Wat is te weinig en wat is te veel?
 
@@ -12,12 +14,12 @@ Bij deze opdracht gaat het om een goede balans. Ik wil studenten helpen, maar ze
 | --- | --- | --- | --- |
 | Aanwezig zijn | Niet komen of niet laten weten dat ik er niet ben. | Op het afgesproken moment aanwezig zijn. | Zoveel extra helpen dat ik niet meer aan mijn eigen werk toekom. |
 | Op studenten afstappen | Alleen wachten tot iemand mij iets vraagt. | Zelf vragen hoe het gaat en of iemand hulp nodig heeft. | Steeds onderbreken terwijl iemand zelf bezig is. |
-| Luisteren en doorvragen | Meteen een antwoord geven zonder de vraag goed te begrijpen. | Eerst luisteren en vragen wat iemand al heeft geprobeerd. | Zoveel vragen stellen dat iemand niet verder komt. |
+| Luisteren en doorvragen | Meteen een antwoord geven zonder de vraag goed te begrijpen. | Eerst luisteren, de vraag samenvatten en vragen wat iemand al heeft geprobeerd. | Zoveel vragen stellen dat iemand niet verder komt. |
 | Voorbereiden en helpen | Niet weten wat de opdracht is. | De opdracht vooraf bekijken en studenten op weg helpen. | De opdracht voor ze uitwerken. |
-| Vragen beantwoorden | Onduidelijk uitleggen of vragen vermijden. | Een duidelijke uitleg geven en de student zelf laten proberen. | Alles tegelijk uitleggen of de code overnemen. |
+| Vragen over HTML, CSS en JS beantwoorden | Onduidelijk uitleggen of vragen vermijden. | Duidelijk uitleggen en de student zelf laten proberen. | Alles tegelijk uitleggen of de code overnemen. |
 | Code- en designreviews geven | Alleen zeggen dat iets fout is. | Benoemen wat goed gaat en uitleggen wat beter kan. | Alles willen veranderen naar hoe ik het zelf zou maken. |
-| De squad leader op de hoogte houden | Problemen niet doorgeven. | Kort bespreken wat goed gaat en waar studenten op vastlopen. | Elk klein ding doorgeven. |
-| Een eigen uitleg geven – optioneel | Iets willen delen, maar het steeds uitstellen. | Een kort onderwerp uitleggen dat aansluit bij de opdracht. | Te lang doorgaan of het te moeilijk maken. |
+| De squad leader op de hoogte houden | Belangrijke problemen niet doorgeven. | Kort bespreken wat goed gaat en waar studenten op vastlopen. | Elk klein ding doorgeven. |
+| Een workshop of presentatie geven | Geen uitleg geven terwijl ik daar wel een rol in heb afgesproken. | Een duidelijk onderdeel uitleggen en afstemmen met de docenten. | Te lang doorgaan of zoveel uitleg geven dat studenten niet zelf aan de slag kunnen. |
 
 ## 2. Waar sta ik nu en waar wil ik naartoe?
 
@@ -38,13 +40,13 @@ De studenten hebben zelf geen positie op deze schaal gekozen. Ik heb hun opmerki
 | Taak | Mijn inschatting │ | Vanuit de feedback ● | Mijn doel ☆ |
 | --- | --- | --- | --- |
 | Aanwezig zijn | Ik heb twee momenten beschreven. Mijn aanwezigheid over de hele periode moet ik nog bijhouden. | Hierover staat niets op de formulieren. | 3 |
-| Actief hulp aanbieden | 3 | 3 | 3 |
-| Luisteren en doorvragen | 2 | Ongeveer 3, maar over doorvragen staat weinig concrete feedback. | 3 |
-| Voorbereiden en helpen | 3 voor het helpen. Mijn voorbereiding heb ik nog niet vastgelegd. | 3 voor het helpen. | 3 |
-| Vragen beantwoorden | 3 voor de HTML- en CSS-vragen die ik heb behandeld. | 3 | 3 |
-| Code- en designreviews geven | 2 | 3 | 3 |
+| Actief hulp aanbieden | 3 | 3 – studenten vonden mij behulpzaam en ik controleerde hoe het ging. | 3 |
+| Luisteren en doorvragen | 2 – ik kan soms snel naar een oplossing gaan. | Ongeveer 3 – studenten voelden zich gerustgesteld, maar over doorvragen staat weinig concrete feedback. | 3 |
+| Voorbereiden en helpen | 3 voor het helpen. Mijn voorbereiding heb ik nog niet vastgelegd. | 3 – studenten vonden mijn uitleg van opdrachten en tools duidelijk. | 3 |
+| Vragen beantwoorden | 3 voor de HTML- en CSS-vragen die ik heb behandeld. | 3 – studenten vonden dat ik goed kon uitleggen. | 3 |
+| Code- en designreviews geven | 2 – mijn feedback helpt, maar ik wil de opbouw verbeteren. | 3 – studenten vonden dat ik snel problemen herkende en nuttige feedback gaf. | 3 |
 | Terugkoppelen aan de squad leader | Dit heb ik nog niet beschreven. | Hierover staat niets op de formulieren. | 3 |
-| Een eigen uitleg geven – optioneel | Ik heb nog geen workshop voor eerstejaars beschreven. | Hierover staat niets op de formulieren. | 3, als ik dit ga doen. |
+| Een workshop uitleggen | 3 – ik heb de WCAG-audit uitgelegd en studenten geholpen. De docenten gaven hier ook uitleg over. | 3 – studenten vonden mijn uitleg duidelijk en noemden dat ze tools en de WCAG-audit beter begrepen. | 3 |
 
 ## 3. Wat zeggen de eerstejaars?
 
@@ -77,9 +79,9 @@ Ik wil daarbij wel ruimte geven als iemand het eerst zelf wil proberen.
 
 ### Beter luisteren en doorvragen
 
-Ik zie soms snel wat er fout gaat en wil dan meteen helpen. De volgende keer wil ik eerst vragen wat de student probeert te maken en wat die al heeft geprobeerd.
+Ik zie soms snel wat er fout gaat en wil dan meteen helpen. De volgende keer wil ik eerst vragen wat de student probeert te maken en wat die al heeft geprobeerd. Daarna vat ik de vraag kort samen om te controleren of ik het goed begrijp.
 
-Daarna kan ik mijn uitleg beter laten aansluiten op de vraag. Ik wil ook vaker vragen of de student zelf kan laten zien wat de volgende stap is.
+Zo kan ik mijn uitleg beter laten aansluiten op de vraag. Ik wil ook vaker de student zelf laten zien wat de volgende stap is.
 
 ### Voorbereiden
 
@@ -105,11 +107,13 @@ Dit komt nog niet terug in mijn verslag. De volgende periode wil ik kort doorgev
 
 Dat hoeft niet over iedere kleine vraag, maar bijvoorbeeld wel als meerdere studenten hetzelfde probleem hebben.
 
-### Zelf een korte uitleg geven
+### De WCAG-audit uitleggen
 
-Dit onderdeel is optioneel. Als ik het ga doen, lijkt een korte uitleg over skiplinks of HTML-validatorfouten mij handig. Daar heb ik al vragen over gekregen.
+Ik heb tijdens de workshop uitleg gegeven over de WCAG-audit en studenten geholpen bij de uitvoering. De docenten legden de opdracht ook uit. Mijn rol was om extra uitleg te geven, vragen te beantwoorden en mee te kijken als studenten vastliepen.
 
-Ik zou eerst een klein voorbeeld laten zien en de studenten daarna zelf iets laten proberen.
+Ik heb bijvoorbeeld geholpen met skiplinks, de HTML-validator en tools om toegankelijkheid te controleren. Uit de feedback blijkt dat studenten mijn uitleg duidelijk vonden en er iets aan hadden.
+
+De volgende keer wil ik vooraf met de docenten afstemmen welk onderdeel ik kan uitleggen. Ook wil ik na mijn uitleg de studenten zelf iets laten controleren, zodat ik kan zien of ze het begrijpen.
 
 ## 5. Wat neem ik mee?
 
@@ -117,7 +121,7 @@ Mijn eigen inschatting en de feedback komen voor een groot deel overeen. Ik vond
 
 Bij het geven van reviews ben ik zelf wat kritischer. Studenten vonden mijn feedback bruikbaar, maar ik weet dat ik de tip van Krijn nog moet toepassen. Ook wil ik beter doorvragen voordat ik een oplossing geef.
 
-Op een aantal formulieren stonden geen verbeterpunten. Daar kan ik weinig uit halen over wat beter kan. Daarom wil ik de volgende keer gerichter vragen: “Ging mijn uitleg te snel?” of “Had je genoeg ruimte om het zelf te proberen?”
+Op een aantal formulieren stonden geen verbeterpunten. Daardoor weet ik nog niet precies wat die studenten anders zouden willen. De volgende keer wil ik daarom gerichter vragen: “Ging mijn uitleg te snel?” of “Had je genoeg ruimte om het zelf te proberen?”
 
 Ik ben vooral blij dat de eerstejaars iets aan mijn hulp hadden. Ik vond het zelf ook leuk en heb door hun vragen opnieuw over mijn eigen keuzes in code nagedacht.
 
@@ -125,14 +129,14 @@ Ik ben vooral blij dat de eerstejaars iets aan mijn hulp hadden. Ik vond het zel
 
 Hieronder staan de zes feedbackformulieren die ik voor deze reflectie heb gebruikt.
 
-<img width="1500" height="2000" alt="Feedbackformulier eerstejaarsstudent 1" src="https://github.com/user-attachments/assets/6134d36a-f5c9-42ed-9c42-bf835a1c7f37" />
+<img width="1500" height="800" alt="Feedbackformulier eerstejaarsstudent 1" src="https://github.com/user-attachments/assets/6134d36a-f5c9-42ed-9c42-bf835a1c7f37" />
 
-<img width="1500" height="2000" alt="Feedbackformulier eerstejaarsstudent 2" src="https://github.com/user-attachments/assets/2237cc67-2679-434f-a632-f34c585a8b42" />
+<img width="1500" height="800" alt="Feedbackformulier eerstejaarsstudent 2" src="https://github.com/user-attachments/assets/2237cc67-2679-434f-a632-f34c585a8b42" />
 
-<img width="1500" height="2000" alt="Feedbackformulier eerstejaarsstudent 3" src="https://github.com/user-attachments/assets/0fe9a49b-5cf4-483e-bb6a-ce8b9348985b" />
+<img width="1500" height="800" alt="Feedbackformulier eerstejaarsstudent 3" src="https://github.com/user-attachments/assets/0fe9a49b-5cf4-483e-bb6a-ce8b9348985b" />
 
-<img width="1500" height="2000" alt="Feedbackformulier eerstejaarsstudent 4" src="https://github.com/user-attachments/assets/f08095f5-61f1-4de2-89a5-01455a6f954d" />
+<img width="1500" height="800" alt="Feedbackformulier eerstejaarsstudent 4" src="https://github.com/user-attachments/assets/f08095f5-61f1-4de2-89a5-01455a6f954d" />
 
-<img width="1500" height="2000" alt="Feedbackformulier eerstejaarsstudent 5" src="https://github.com/user-attachments/assets/e806007e-0952-4abd-a1cc-d126abe4d18e" />
+<img width="1500" height="800" alt="Feedbackformulier eerstejaarsstudent 5" src="https://github.com/user-attachments/assets/e806007e-0952-4abd-a1cc-d126abe4d18e" />
 
-<img width="1500" height="2000" alt="Feedbackformulier eerstejaarsstudent 6" src="https://github.com/user-attachments/assets/938648d7-d579-4ebd-bf82-c6403b8e8758" />
+<img width="1500" height="800" alt="Feedbackformulier eerstejaarsstudent 6" src="https://github.com/user-attachments/assets/938648d7-d579-4ebd-bf82-c6403b8e8758" />
