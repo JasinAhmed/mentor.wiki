@@ -1,129 +1,135 @@
-# Reflectie op mijn mentorschap
+# Mentorfeedback – Reflectie
 
-Ik heb gekeken naar hoe ik de eerstejaars heb geholpen en wat zij daarvan vonden. Op 30 september gaf ik feedback op CSS-layout en op 21 oktober hielp ik bij de WCAG-audit. Ik heb ook vragen beantwoord over HTML, CSS, de HTML-validator en skiplinks.
+Ik heb per mentortaak beschreven wat tekort en teveel is. Op de lijn laat ik zien waar ik mezelf plaats, waar de eerstejaars mij op basis van hun feedback zouden plaatsen en waar ik de volgende periode wil staan.
 
-Tijdens de WCAG-audit heb ik uitleg gegeven en studenten geholpen met de opdracht. De docenten gaven hier ook uitleg over. Ik deed dit dus samen met hen.
+**Legenda:**  
+`│` = mijn eigen inschatting  
+`●` = mijn interpretatie van de feedback van eerstejaars  
+`☆` = mijn gewenste positie  
 
-Uit de feedback blijkt dat studenten mijn uitleg duidelijk vonden en dat ik een goede sfeer bracht. Daar ben ik blij mee. Er zijn ook dingen die ik wil verbeteren, zoals rustiger praten en beter doorvragen voordat ik een oplossing geef.
+Als ik over een taak geen concrete feedback heb gekregen, zet ik geen stip. De posities zijn mijn inschatting; de studenten hebben deze niet zelf op de lijn gezet.
 
-## 1. Wat is te weinig en wat is te veel?
+### 1. Iedere twee weken aanwezig zijn
 
-Bij deze opdracht gaat het om een goede balans. Ik wil studenten helpen, maar ze moeten ook zelf kunnen nadenken en dingen proberen.
+**Tekort:** Niet aanwezig zijn of niet doorgeven dat ik niet kan.  
+**Teveel:** Zoveel extra aanwezig zijn dat mijn eigen opdrachten blijven liggen.
 
-| Mijn taak | Te weinig | Goede balans | Te veel |
-| --- | --- | --- | --- |
-| Aanwezig zijn | Niet komen of niet laten weten dat ik er niet ben. | Op het afgesproken moment aanwezig zijn. | Zoveel extra helpen dat ik niet meer aan mijn eigen werk toekom. |
-| Op studenten afstappen | Alleen wachten tot iemand mij iets vraagt. | Zelf vragen hoe het gaat en of iemand hulp nodig heeft. | Steeds onderbreken terwijl iemand zelf bezig is. |
-| Luisteren en doorvragen | Meteen een antwoord geven zonder de vraag goed te begrijpen. | Eerst luisteren, de vraag samenvatten en vragen wat iemand al heeft geprobeerd. | Zoveel vragen stellen dat iemand niet verder komt. |
-| Voorbereiden en helpen | Niet weten wat de opdracht is. | De opdracht vooraf bekijken en studenten op weg helpen. | De opdracht voor ze uitwerken. |
-| Vragen over HTML, CSS en JS beantwoorden | Onduidelijk uitleggen of vragen vermijden. | Duidelijk uitleggen en de student zelf laten proberen. | Alles tegelijk uitleggen of de code overnemen. |
-| Code- en designreviews geven | Alleen zeggen dat iets fout is. | Benoemen wat goed gaat en uitleggen wat beter kan. | Alles willen veranderen naar hoe ik het zelf zou maken. |
-| De squad leader op de hoogte houden | Belangrijke problemen niet doorgeven. | Kort bespreken wat goed gaat en waar studenten op vastlopen. | Elk klein ding doorgeven. |
-| Een workshop of presentatie geven | Geen uitleg geven terwijl ik daar wel een rol in heb afgesproken. | Een duidelijk onderdeel uitleggen en afstemmen met de docenten. | Te lang doorgaan of zoveel uitleg geven dat studenten niet zelf aan de slag kunnen. |
+```text
+Tekort ---------------│☆--------------- Teveel
+```
 
-## 2. Waar sta ik nu en waar wil ik naartoe?
+Ik plaats mezelf in het midden op basis van de mentormomenten die ik heb beschreven. Ik heb toen studenten geholpen met CSS-layout en de WCAG-audit. Mijn aanwezigheid over de hele periode heb ik nog niet goed bijgehouden. Vanuit de eerstejaars heb ik hierover geen concrete feedback gekregen.
 
-Voor de posities gebruik ik deze schaal:
+De volgende periode wil ik op de afgesproken momenten aanwezig zijn en na afloop kort opschrijven wat ik heb gedaan. Als ik niet kan, geef ik dit op tijd door.
 
-- **1:** veel te weinig.
-- **2:** iets te weinig.
-- **3:** een goede balans.
-- **4:** iets te veel.
-- **5:** veel te veel.
+### 2. Actief op eerstejaars afstappen
 
-Een 5 is dus niet beter dan een 3.
+**Tekort:** Alleen wachten tot studenten zelf naar mij toe komen.  
+**Teveel:** Studenten steeds onderbreken of hulp opdringen terwijl ze zelf verder kunnen.
 
-**│** is mijn eigen inschatting, **●** is mijn inschatting op basis van de feedback en **☆** is mijn doel voor de volgende periode.
+```text
+Tekort ---------------│●☆-------------- Teveel
+```
 
-De studenten hebben zelf geen positie op deze schaal gekozen. Ik heb hun opmerkingen gebruikt om in te schatten waar zij mij zouden plaatsen.
+Ik plaats mezelf in het midden. Ik liep langs om te vragen hoe het ging en of iemand hulp nodig had. Studenten vonden mij behulpzaam en gaven aan dat ik controleerde hoe het met de opdracht ging. Daarom plaats ik de stip ook in het midden.
 
-| Taak | Mijn inschatting │ | Vanuit de feedback ● | Mijn doel ☆ |
-| --- | --- | --- | --- |
-| Aanwezig zijn | Ik heb twee momenten beschreven. Mijn aanwezigheid over de hele periode moet ik nog bijhouden. | Hierover staat niets op de formulieren. | 3 |
-| Actief hulp aanbieden | 3 | 3 – studenten vonden mij behulpzaam en ik controleerde hoe het ging. | 3 |
-| Luisteren en doorvragen | 2 – ik kan soms snel naar een oplossing gaan. | Ongeveer 3 – studenten voelden zich gerustgesteld, maar over doorvragen staat weinig concrete feedback. | 3 |
-| Voorbereiden en helpen | 3 voor het helpen. Mijn voorbereiding heb ik nog niet vastgelegd. | 3 – studenten vonden mijn uitleg van opdrachten en tools duidelijk. | 3 |
-| Vragen beantwoorden | 3 voor de HTML- en CSS-vragen die ik heb behandeld. | 3 – studenten vonden dat ik goed kon uitleggen. | 3 |
-| Code- en designreviews geven | 2 – mijn feedback helpt, maar ik wil de opbouw verbeteren. | 3 – studenten vonden dat ik snel problemen herkende en nuttige feedback gaf. | 3 |
-| Terugkoppelen aan de squad leader | Dit heb ik nog niet beschreven. | Hierover staat niets op de formulieren. | 3 |
-| Een workshop uitleggen | 3 – ik heb de WCAG-audit uitgelegd en studenten geholpen. De docenten gaven hier ook uitleg over. | 3 – studenten vonden mijn uitleg duidelijk en noemden dat ze tools en de WCAG-audit beter begrepen. | 3 |
+Dit wil ik behouden. Ik wil vooral blijven letten op studenten die niet snel zelf een vraag stellen, zonder hun werk over te nemen.
 
-## 3. Wat zeggen de eerstejaars?
+### 3. Luisteren, samenvatten en doorvragen
 
-Ik heb zes feedbackformulieren gekregen. Dit zijn de belangrijkste punten:
+**Tekort:** Meteen een oplossing geven zonder de vraag goed te begrijpen.  
+**Teveel:** Zoveel doorvragen dat de student niet verder komt.
 
-- Ik was ontspannen en stelde studenten gerust.
-- Ik controleerde of ze met de opdracht bezig waren.
-- Ik was vrolijk en kon goed uitleggen.
-- Ik liet tools zien die ze konden gebruiken.
-- Ik stond open om iedereen te helpen.
-- Ik herkende snel problemen in de code.
-- Ik zorgde voor een goede sfeer.
-- Mijn volume mocht soms wat lager.
+```text
+Tekort --------│-------☆--------------- Teveel
+```
 
-Een student schreef bijvoorbeeld dat hij door mijn feedback begreep dat de percentages in zijn Grid-layout te hoog waren. Een andere student noemde het downloaden van CCA en het uitvoeren van een WCAG-audit.
+Ik plaats mezelf iets richting tekort. Soms zie ik snel wat er fout gaat en wil ik meteen een oplossing geven. Ik vraag dan nog niet genoeg wat de student precies probeert te maken en wat die al heeft geprobeerd.
 
-Dat vind ik fijn om terug te lezen, want het laat zien dat ze iets met mijn uitleg konden doen.
+Studenten vonden mijn uitleg duidelijk, maar over luisteren, samenvatten en doorvragen kreeg ik geen concrete feedback. Daarom zet ik hier geen stip.
 
-## 4. Wat wil ik verbeteren?
+Ik wil naar het midden. Voordat ik uitleg geef, vraag ik wat de student wil bereiken en wat al geprobeerd is. Daarna vat ik de vraag kort samen om te controleren of ik het goed begrijp.
 
-### Aanwezig zijn
+### 4. Workshops voorbereiden en helpen bij de opdracht
 
-Ik wil de mentormomenten in mijn agenda zetten en daarna kort opschrijven wat ik heb gedaan. Zo kan ik beter laten zien wanneer ik aanwezig was en waarmee ik studenten heb geholpen.
+**Tekort:** De opdracht niet kennen en daardoor weinig kunnen helpen.  
+**Teveel:** Alles vooraf uitwerken en de opdracht voor de student maken.
 
-### Zelf hulp aanbieden
+```text
+Tekort -----------│----●☆-------------- Teveel
+```
 
-Dit ging volgens mij goed. Studenten vonden mij behulpzaam en ik liep langs om te kijken hoe het ging. Ik wil dit blijven doen en ook letten op studenten die niet zo snel zelf een vraag stellen.
+Ik plaats mezelf iets links van het midden. Het helpen ging goed, maar mijn voorbereiding kan bewuster en duidelijker. Tijdens de WCAG-audit heb ik studenten geholpen met de opdracht en de tools.
 
-Ik wil daarbij wel ruimte geven als iemand het eerst zelf wil proberen.
+De eerstejaars vonden mijn uitleg duidelijk. Daarom plaats ik hun feedback over het helpen in het midden. Over mijn voorbereiding zegt hun feedback niets.
 
-### Beter luisteren en doorvragen
+De volgende periode wil ik vooraf de opdracht bekijken en onderdelen die ik niet begrijp uitzoeken. Zo kan ik gerichter helpen en de student zelf het werk laten doen.
 
-Ik zie soms snel wat er fout gaat en wil dan meteen helpen. De volgende keer wil ik eerst vragen wat de student probeert te maken en wat die al heeft geprobeerd. Daarna vat ik de vraag kort samen om te controleren of ik het goed begrijp.
+### 5. Vragen over HTML, CSS en JS beantwoorden
 
-Zo kan ik mijn uitleg beter laten aansluiten op de vraag. Ik wil ook vaker de student zelf laten zien wat de volgende stap is.
+**Tekort:** Vragen vermijden of uitleg geven waar de student niet mee verder kan.  
+**Teveel:** Te veel informatie tegelijk geven of de code van de student overnemen.
 
-### Voorbereiden
+```text
+Tekort ---------------│●☆-------------- Teveel
+```
 
-Voor een volgend mentormoment wil ik de opdracht vooraf bekijken. Dan weet ik beter waar de studenten mee bezig zijn en welke vragen ik kan verwachten.
+Ik plaats mezelf in het midden voor de vragen die ik heb behandeld. Ik heb onder andere geholpen met CSS Grid, skiplinks en de HTML-validator. Een student gaf aan dat hij door mijn feedback begreep dat de percentages in zijn Grid-layout te hoog waren.
 
-Ik hoef niet alles al op te lossen, maar wil wel begrijpen wat ze moeten doen.
+Studenten vonden dat ik goed kon uitleggen. Daarom plaats ik de stip ook in het midden. Mijn concrete voorbeelden gaan vooral over HTML en CSS; over JS heb ik hier nog geen voorbeeld vastgelegd.
 
-### Rustiger uitleggen
+Ik wil deze balans behouden. Wel wil ik minder hard praten en na mijn uitleg de student zelf iets laten aanpassen. Als ik iets niet weet, zoek ik het samen met de student op.
 
-Studenten vonden mijn uitleg duidelijk. Dat wil ik behouden. Wel kreeg ik de tip om minder hard te praten. Daar ga ik de volgende keer op letten.
+### 6. Code- en designreviews geven
 
-Als ik iets niet weet, wil ik dat gewoon zeggen en het samen opzoeken. Ik hoef niet op iedere vraag meteen een antwoord te hebben.
+**Tekort:** Alleen zeggen dat iets fout is of een verbeterpunt noemen zonder uitleg.  
+**Teveel:** Alles willen veranderen naar mijn eigen voorkeur en te veel feedback tegelijk geven.
 
-### Feedback beter opbouwen
+```text
+Tekort ----------│-----●☆-------------- Teveel
+```
 
-Van Krijn kreeg ik de tip om eerst te zeggen wat goed gaat en daarna de verbeterpunten te bespreken. Dat wil ik bij mijn volgende review toepassen.
+Ik plaats mezelf iets richting tekort. Mijn feedback helpt studenten, maar ik wil de opbouw verbeteren. Van Krijn kreeg ik eerder de tip om eerst te benoemen wat goed gaat en daarna de verbeterpunten te bespreken.
 
-Ik wil minimaal één goed punt noemen en daarna een duidelijk verbeterpunt met uitleg. Waar mogelijk zet ik dit in een issue, zodat de student het later kan teruglezen.
+Studenten vonden mijn feedback nuttig en gaven aan dat ik problemen snel herkende. Daarom plaats ik hun stip dichter bij het midden dan mijn eigen inschatting.
 
-### Terugkoppelen aan de squad leader
+Bij mijn volgende reviews wil ik eerst een concreet positief punt noemen. Daarna geef ik een verbeterpunt met uitleg. Waar mogelijk zet ik dit in een GitHub issue, zodat de student het kan teruglezen.
 
-Dit komt nog niet terug in mijn verslag. De volgende periode wil ik kort doorgeven waar studenten vaker tegenaan lopen en welke onderwerpen al goed gaan.
+### 7. De squad leader op de hoogte houden
 
-Dat hoeft niet over iedere kleine vraag, maar bijvoorbeeld wel als meerdere studenten hetzelfde probleem hebben.
+**Tekort:** Niet terugkoppelen waar studenten op vastlopen of welke vooruitgang ze maken.  
+**Teveel:** Iedere kleine vraag doorgeven terwijl de student zelf verder kan.
 
-### De WCAG-audit uitleggen
+```text
+Tekort ------│---------☆--------------- Teveel
+```
 
-Ik heb tijdens de workshop uitleg gegeven over de WCAG-audit en studenten geholpen bij de uitvoering. De docenten legden de opdracht ook uit. Mijn rol was om extra uitleg te geven, vragen te beantwoorden en mee te kijken als studenten vastliepen.
+Ik plaats mezelf richting tekort. Terugkoppelen komt nog onvoldoende terug in mijn verslag en ik wil dit bewuster doen. Hierover heb ik ook geen concrete feedback van eerstejaars gekregen.
 
-Ik heb bijvoorbeeld geholpen met skiplinks, de HTML-validator en tools om toegankelijkheid te controleren. Uit de feedback blijkt dat studenten mijn uitleg duidelijk vonden en er iets aan hadden.
+De volgende periode wil ik belangrijke voortgang en terugkerende problemen kort bespreken met de squad leader. Bijvoorbeeld wanneer meerdere studenten hetzelfde onderwerp lastig vinden. Zo kan daar bij de begeleiding rekening mee worden gehouden.
 
-De volgende keer wil ik vooraf met de docenten afstemmen welk onderdeel ik kan uitleggen. Ook wil ik na mijn uitleg de studenten zelf iets laten controleren, zodat ik kan zien of ze het begrijpen.
+### 8. Een workshop of presentatie geven
 
-## 5. Wat neem ik mee?
+**Tekort:** Een afgesproken onderdeel niet uitleggen of onvoldoende voorbereiden.  
+**Teveel:** Te lang doorgaan of zoveel uitleg geven dat studenten niet zelf kunnen oefenen.
 
-Mijn eigen inschatting en de feedback komen voor een groot deel overeen. Ik vond het helpen goed gaan en de studenten vonden mij duidelijk en benaderbaar.
+```text
+Tekort ---------------│●☆-------------- Teveel
+```
 
-Bij het geven van reviews ben ik zelf wat kritischer. Studenten vonden mijn feedback bruikbaar, maar ik weet dat ik de tip van Krijn nog moet toepassen. Ook wil ik beter doorvragen voordat ik een oplossing geef.
+Ik plaats mezelf in het midden voor mijn bijdrage aan de WCAG-workshop. Ik heb uitleg gegeven en studenten geholpen bij de uitvoering. De docenten gaven ook uitleg; ik heb deze workshop dus niet alleen gegeven.
 
-Op een aantal formulieren stonden geen verbeterpunten. Daardoor weet ik nog niet precies wat die studenten anders zouden willen. De volgende keer wil ik daarom gerichter vragen: “Ging mijn uitleg te snel?” of “Had je genoeg ruimte om het zelf te proberen?”
+Studenten vonden mijn uitleg duidelijk en noemden dat ze de tools en de WCAG-audit beter begrepen. Daarom plaats ik de stip ook in het midden.
 
-Ik ben vooral blij dat de eerstejaars iets aan mijn hulp hadden. Ik vond het zelf ook leuk en heb door hun vragen opnieuw over mijn eigen keuzes in code nagedacht.
+De volgende keer wil ik vooraf met de docenten afstemmen welk onderdeel ik uitleg. Daarna laat ik studenten zelf iets controleren, zodat ik kan zien of mijn uitleg duidelijk was.
+
+### Wat neem ik mee?
+
+De eerstejaars vonden mij behulpzaam, duidelijk en benaderbaar. Dat wil ik behouden. Mijn belangrijkste verbeterpunten zijn beter doorvragen, rustiger uitleggen en mijn feedback opbouwen volgens de tip van Krijn.
+
+Niet op ieder formulier stond een verbeterpunt. Dat betekent voor mij niet automatisch dat alles goed ging. De volgende keer wil ik gerichter vragen of mijn uitleg rustig genoeg was en of studenten voldoende ruimte kregen om zelf iets te proberen.
+
+**Bewijs:** [[Mentorwiki – Mentormomenten, reflectie en feedbackformulieren](https://github.com/JasinAhmed/mentor/wiki/Mentor-2e-Jaar)](https://github.com/JasinAhmed/mentor/wiki/Mentor-2e-Jaar)
 
 ## Bewijs: feedback van eerstejaars
 
