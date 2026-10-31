@@ -129,8 +129,6 @@ De eerstejaars vonden mij behulpzaam, duidelijk en benaderbaar. Dat wil ik behou
 
 Niet op ieder formulier stond een verbeterpunt. Dat betekent voor mij niet automatisch dat alles goed ging. De volgende keer wil ik gerichter vragen of mijn uitleg rustig genoeg was en of studenten voldoende ruimte kregen om zelf iets te proberen.
 
-**Bewijs:** [[Mentorwiki – Mentormomenten, reflectie en feedbackformulieren](https://github.com/JasinAhmed/mentor/wiki/Mentor-2e-Jaar)](https://github.com/JasinAhmed/mentor/wiki/Mentor-2e-Jaar)
-
 ## Bewijs: feedback van eerstejaars
 
 Hieronder staan de zes feedbackformulieren die ik voor deze reflectie heb gebruikt.
